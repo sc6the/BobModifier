@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "${id}",
+    "name": "${name}",
+    "description": "Separate first- and third-person view bobbing strength (0–200% of vanilla).",
+    "version": "${version}",
+    "mcversion": "${mcVersionStr}",
+    "url": "",
+    "authorList": [],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
